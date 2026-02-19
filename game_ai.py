@@ -1,8 +1,12 @@
-# -*- coding: utf-8 -*-
+"""AI module containing agents and AI-related classes."""
 
 import os
 import time
-from game_utils import *
+from game_utils import (
+    Position, Node, LoopedTuple, PredicateDict, Rational, RealLine,
+    translate, process_direction, dice, update, get_item_safe,
+    retrieve_item, insert_to_sorted
+)
 
 
 

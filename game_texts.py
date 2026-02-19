@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+"""Text module containing game texts and phrases."""
 
 TALK_SUMMON = ["У нас есть пара правок по текущей фиче", \
                "Вот здесь шрифты немного не те",\
