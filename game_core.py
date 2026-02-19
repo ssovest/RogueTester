@@ -1,8 +1,16 @@
-# -*- coding: utf-8 -*-
+"""Core module containing main game classes."""
 
-from game_ai import *
-from game_utils import *
-from game_texts import *
+from game_ai import (
+    dumb_agent, get_target, search_path, standing_agent, summoned_agent,
+    owner_agent, player_agent, BugSoul, HumanSoul, Soul
+)
+from game_utils import (
+    Position, Node, LoopedTuple, PredicateDict, Rational, RealLine,
+    translate, process_direction, dice, update, get_item_safe,
+    retrieve_item, insert_to_sorted
+)
+from game_texts import TALK_GAMES, TALK_SUMMON
+import random
 
 
 

@@ -1,6 +1,9 @@
-#coding -*- utf-8 -*-
+"""Main game module."""
 
-from game_core import *
+from game_core import (
+    Position, Adventurer, Room, CoffeeMachine, GameMachine, Door, Bug, Owner,
+    Item, ItemFooBar, ItemBook, ItemTestGrenade
+)
 
 """
 Тут пока бардак, файл по-быстрому состряпан для обеспечения

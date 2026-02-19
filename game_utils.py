@@ -1,4 +1,4 @@
-# -*- coding: utf-8 -*-
+"""Utility module containing helper classes and functions."""
 
 import random
 import math
